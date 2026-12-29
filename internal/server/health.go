@@ -65,7 +65,7 @@ func (s HealthServer) livenessHandler(w http.ResponseWriter, r *http.Request) {
 }
 
 // readinessHandler checks if the server is ready. It writes 200/OK if the
-// healthy flag is set to "true" and 503/Service Unavailable otherwise.
+// ready flag is set to "true" and 503/Service Unavailable otherwise.
 func (s HealthServer) readinessHandler(w http.ResponseWriter, r *http.Request) {
 	ready := s.status.IsReady()
 	var err error
