@@ -7,7 +7,7 @@ import (
 	"time"
 )
 
-// ServerOptions contains the argument passed as environment variables that
+// ServerOptions contains the arguments passed as environment variables that
 // influence the server.
 type ServerOptions struct {
 	// Webhook host
@@ -61,7 +61,7 @@ func (o ServerOptions) GetReadTimeout() time.Duration {
 	return time.Duration(o.ReadTimeout) * time.Millisecond
 }
 
-// GetWriteTimeout returns the read timeout in milliseconds.
+// GetWriteTimeout returns the write timeout in milliseconds.
 func (o ServerOptions) GetWriteTimeout() time.Duration {
 	return time.Duration(o.WriteTimeout) * time.Millisecond
 }
